@@ -1,0 +1,6 @@
+{
+  "name": "SKY STRIKE",
+  "description": "Fullscreen landscape open-world air combat game featuring the F-22A Raptor, enemy jets, AWACS radar, SAM sites, B-2 air strikes, flares, and FLIR satellite lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
